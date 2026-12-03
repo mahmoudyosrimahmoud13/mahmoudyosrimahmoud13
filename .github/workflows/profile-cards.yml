@@ -20,9 +20,13 @@ jobs:
   summary-cards:
     runs-on: ubuntu-latest
     steps:
+      # The cards are saved with git, so the repo has to be checked out first.
+      - uses: actions/checkout@v4
+      # SUMMARY_GITHUB_TOKEN is a personal access token (Settings > Secrets > Actions).
+      # Without it only some cards can be drawn, so it falls back to the built-in token.
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: main
