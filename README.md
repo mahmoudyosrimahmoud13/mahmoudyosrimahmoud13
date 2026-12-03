@@ -1,23 +1,62 @@
-# 👋 Hey, I'm Mahmoud.
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+  <img src="assets/header-dark.svg" width="100%" alt="Mahmoud Yosri: Python developer, ML engineer, Flutter developer" />
+</picture>
+
+<a href="https://mahmoudyosrimahmoud13.github.io"><img src="https://img.shields.io/badge/Portfolio-ffd447?style=for-the-badge&logo=googlechrome&logoColor=142a7a" alt="Portfolio" /></a>
+<a href="https://mahmoudyosrimahmoud13.github.io/cv/Mahmoud_Yosri_Python_CV.pdf"><img src="https://img.shields.io/badge/Python_CV-142a7a?style=for-the-badge&logo=python&logoColor=ffd447" alt="Python CV" /></a>
+<a href="https://mahmoudyosrimahmoud13.github.io/cv/Mahmoud_Yosri_ML_CV.pdf"><img src="https://img.shields.io/badge/ML_CV-142a7a?style=for-the-badge&logo=pytorch&logoColor=ffd447" alt="ML CV" /></a>
+<a href="https://mahmoudyosrimahmoud13.github.io/cv/Mahmoud_Yosri_Flutter_CV.pdf"><img src="https://img.shields.io/badge/Flutter_CV-142a7a?style=for-the-badge&logo=flutter&logoColor=ffd447" alt="Flutter CV" /></a>
+<a href="https://www.linkedin.com/in/mahmoud-yosri-b30a89212/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mahmooudyosri@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
+
+## 👋 Hey, I'm Mahmoud
+
+<img src="urahara-kisuke-urahara.gif" align="right" width="300" alt="Urahara Kisuke" />
 
 I'm just a guy who likes to build things that actually work.
 
-**Python developer · ML engineer · Flutter developer**
+- 🧱 I build **whole products**, from the model to the screen
+- 🐍 **Python and FastAPI** back ends on PostgreSQL or SQLite
+- 🧠 The **machine learning** inside them, often running fully offline
+- 📱 **Flutter** apps on top, for Android, iOS and desktop
+- 🌍 Based in **Alexandria, Egypt** · Arabic and English
 
-I build whole products, from the model to the screen: **Python** and **FastAPI** back ends, the **machine learning** inside them, and **Flutter** apps on top. Based in Alexandria, Egypt.
+<br clear="right" />
 
-<p align="center">
-  <a href="https://mahmoudyosrimahmoud13.github.io"><b>🌐 Portfolio</b></a> ·
-  <a href="https://mahmoudyosrimahmoud13.github.io/cv/Mahmoud_Yosri_Python_CV.pdf"><b>📄 Python CV</b></a> ·
-  <a href="https://mahmoudyosrimahmoud13.github.io/cv/Mahmoud_Yosri_ML_CV.pdf"><b>📄 ML CV</b></a> ·
-  <a href="https://mahmoudyosrimahmoud13.github.io/cv/Mahmoud_Yosri_Flutter_CV.pdf"><b>📄 Flutter CV</b></a> ·
-  <a href="https://www.linkedin.com/in/mahmoud-yosri-b30a89212/"><b>💼 LinkedIn</b></a> ·
-  <a href="mailto:mahmooudyosri@gmail.com"><b>📫 Email</b></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.svg" />
+  <img src="assets/skills-dark.svg" width="100%" alt="Skills: Python, FastAPI, PyTorch, TensorFlow, scikit-learn, Flutter, Dart, Firebase, Supabase, Next.js, PostgreSQL, Docker and more" />
+</picture>
 
-<p align="center">
-  <img src="urahara-kisuke-urahara.gif" width="360" alt="Urahara Kisuke" />
-</p>
+## 📊 GitHub at a glance
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/yeblu/0-profile-details.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/github/0-profile-details.svg" />
+  <img src="profile-summary-card-output/yeblu/0-profile-details.svg" width="100%" alt="Contributions" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/yeblu/3-stats.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/github/3-stats.svg" />
+  <img src="profile-summary-card-output/yeblu/3-stats.svg" width="49%" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/yeblu/2-most-commit-language.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/github/2-most-commit-language.svg" />
+  <img src="profile-summary-card-output/yeblu/2-most-commit-language.svg" width="49%" alt="Most used languages" />
+</picture>
+
+</div>
 
 ---
 
@@ -108,19 +147,21 @@ Text, code, Markdown and images in one note, on **Android, Windows, Linux and ma
 
 ---
 
-### 🛠️ My "Useful Stuff" Stack
-* **Python:** my main language, for APIs, scrapers, data work and ML
-* **ML and AI:** PyTorch, TensorFlow, TFLite, Scikit-Learn, XGBoost, Transformers
-* **Mobile and desktop:** Flutter, Dart, BLoC, Riverpod, Clean Architecture, TDD
-* **Shipping:** GitHub Actions, signed releases, pytest, Playwright, Docker
-* **Back end and web:** FastAPI, PostgreSQL, SQLAlchemy, SQLite, Next.js, Firebase
-* **Data:** Pandas, NumPy, Matplotlib, Seaborn, SQL
-
 ### 📫 Reach out
 If you want to talk shop, collab, or just say hi:
 [**Portfolio**](https://mahmoudyosrimahmoud13.github.io) | [**LinkedIn**](https://www.linkedin.com/in/mahmoud-yosri-b30a89212/) | [**Email**](mailto:mahmooudyosri@gmail.com)
 
 ---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoudyosrimahmoud13/mahmoudyosrimahmoud13/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahmoudyosrimahmoud13/mahmoudyosrimahmoud13/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/mahmoudyosrimahmoud13/mahmoudyosrimahmoud13/output/snake-dark.svg" width="100%" alt="Contribution snake eating my commits" />
+</picture>
+
+</div>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mahmoudyosrimahmoud13&label=STUFF+MAKER+NUMBER&color=blue&style=flat" alt="visitor count" />
